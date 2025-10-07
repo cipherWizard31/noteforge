@@ -7,11 +7,11 @@ export default function Features() {
         <section className="bg-zinc-50 py-16 md:py-32 dark:bg-transparent">
             <div className="@container mx-auto max-w-5xl px-6">
                 <div className="text-center">
-                    <h2 className="text-balance text-4xl font-semibold lg:text-5xl">Built to cover your needs</h2>
-                    <p className="mt-4">Libero sapiente aliquam quibusdam aspernatur, praesentium iusto repellendus.</p>
+                    <h2 className="text-balance text-4xl font-semibold lg:text-5xl">Powerful Features That Keep You Moving Forward.</h2>
+                    <p className="mt-4">From concept to completion, NoteForge streamlines your creative process. Focus on what matters while we handle structure, sync, and simplicity.</p>
                 </div>
                 <div className="@min-4xl:max-w-full @min-4xl:grid-cols-3 mx-auto mt-8 grid max-w-sm gap-6 *:text-center md:mt-16">
-                    <Card className="group shadow-zinc-950/5">
+                    <Card className="group bg-background">
                         <CardHeader className="pb-3">
                             <CardDecorator>
                                 <Zap
@@ -20,15 +20,15 @@ export default function Features() {
                                 />
                             </CardDecorator>
 
-                            <h3 className="mt-6 font-medium">Customizable</h3>
+                            <h3 className="mt-6 font-medium">Smart Organization</h3>
                         </CardHeader>
 
                         <CardContent>
-                            <p className="text-sm">Extensive customization options, allowing you to tailor every aspect to meet your specific needs.</p>
+                            <p className="text-sm">Automatically categorize your notes and projects with AI-powered tags so you can find what you need instantly.</p>
                         </CardContent>
                     </Card>
 
-                    <Card className="group shadow-zinc-950/5">
+                    <Card className="group bg-background">
                         <CardHeader className="pb-3">
                             <CardDecorator>
                                 <Settings2
@@ -37,7 +37,7 @@ export default function Features() {
                                 />
                             </CardDecorator>
 
-                            <h3 className="mt-6 font-medium">You have full control</h3>
+                            <h3 className="mt-6 font-medium">Dev Friendly</h3>
                         </CardHeader>
 
                         <CardContent>
@@ -45,7 +45,7 @@ export default function Features() {
                         </CardContent>
                     </Card>
 
-                    <Card className="group shadow-zinc-950/5">
+                    <Card className="group bg-background">
                         <CardHeader className="pb-3">
                             <CardDecorator>
                                 <Sparkles
